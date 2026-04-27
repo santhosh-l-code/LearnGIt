@@ -1,3 +1,5 @@
 
 
 everyone should be authenticated
+
+public apis should be authenticated like contact , about , home pages
